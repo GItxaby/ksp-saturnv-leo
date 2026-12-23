@@ -1,0 +1,6 @@
+﻿Mission: No DLC Saturn V (Kerbin LEO)
+Result: ORBIT_ACHIEVED at MET 261.9s
+Apoapsis: 200.89 km
+Periapsis: 80.27 km
+Orbital speed: 2280 m/s
+Stages: 9 -> 8 -> 7
