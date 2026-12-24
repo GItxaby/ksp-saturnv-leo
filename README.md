@@ -12,3 +12,9 @@
 * Видео полёта (`saturn_v_leo_run2.mp4`): https://drive.google.com/file/d/1likwE3TlQeFQj66EYbyMSMQovcdR4mru/view?usp=sharing
 * Отчёт по проекту: https://drive.google.com/ССЫЛКА_НА_ОТЧЕТ
 * Презентация: https://drive.google.com/ССЫЛКА_НА_ПРЕЗЕНТАЦИЮ
+
+## Сравнение с данными NASA и скрипт верификации
+
+- `python/compare_nasa_apollo11.py` — скрипт сопоставления телеметрии KSP (`data/telemetry_ksp_leo.csv`) и модели RK4 с метрическими данными NASA по миссии Apollo 11 (AS-506). При отсутствии или пустом CSV подставляет контрольные значения KSP из отчёта, чтобы колонки `ksp`, `ksp_to_nasa_ratio` и `rel_diff_ksp_pct` не оставались пустыми.
+- `data/comparison_nasa_apollo11.csv` — сводная таблица сравнения (`NASA`, `KSP`, `Модель`, отношение `KSP/NASA`, относительное отклонение в %).
+- `report/Аполлон-11_объединённый_отчёт_3-5_и_заключение_3.docx` — объединённый отчёт (разделы 3–5, выводы по таблицам и описание скрипта сравнения).
