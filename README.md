@@ -1,4 +1,4 @@
-﻿# Выведение ракеты Saturn V на орбиту Кербина — Курсовой проект
+# Выведение ракеты Saturn V на орбиту Кербина — Курсовой проект
 
 В этом проекте мы сравниваем расчёт математической модели (2D RK4) с полётом ракеты-носителя Saturn V в Kerbal Space Program. Цель этапа — выведение на низкую орбиту вокруг Кербина (последовательность ступеней `9 -> 8 -> 7`, выход на орбиту `200,89 × 80,27 км`).
 
@@ -13,7 +13,7 @@
 
 - Видео полёта (`saturn_v_leo_run2.mp4`, Google Диск): [https://drive.google.com/file/d/1likwE3TIQeFQj66EYbyMSMQovcdR4mru/view?usp=sharing](https://drive.google.com/file/d/1likwE3TIQeFQj66EYbyMSMQovcdR4mru/view?usp=sharing)
 - Отчёт (PDF): `report/report_saturnv_leo.pdf`
-- Объединённый отчёт (DOCX): `report/Аполлон-11_объединённый_отчёт_3-5_и_заключение_3.docx`
+- Презентация (PPTX): `report/presentation_saturnv_leo.pptx`
 
 ## Сравнение с данными NASA и скрипт верификации
 
